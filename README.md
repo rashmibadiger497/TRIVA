@@ -1,5 +1,11 @@
 # TRIVA — Maternal & Child Survival Network
 
+![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
+![Version](https://img.shields.io/badge/version-v0.1.0-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
+**Live app:** [https://triva-maternal-child-ttsq.bolt.host](https://triva-maternal-child-ttsq.bolt.host)
+
 TRIVA is a maternal and child health platform that combines AI-based symptom triage, predictive care timelines, government scheme guidance, and frontline health worker tools into a single web application. It is built for three audiences: mothers and caregivers, ASHA/ANM health workers, and health administrators.
 
 ## Features
