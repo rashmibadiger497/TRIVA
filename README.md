@@ -35,6 +35,22 @@ TRIVA is a maternal and child health platform that combines AI-based symptom tri
 | **ASHA Command Center** | Jurisdiction-based mother registry with risk status lights, due lists, and household visit priority queues. |
 | **Admin Analytics** | District-level ANC compliance, vaccine coverage heatmaps, scheme utilization, and ASHA performance metrics. |
 
+## Screenshots
+
+> **Preview of the main app views.** Images live in [`docs/screenshots/`](docs/screenshots/).
+
+| Landing Page | Life-Sync Dashboard |
+| --- | --- |
+| ![Landing Page](docs/screenshots/landing.png) | ![Mother Dashboard](docs/screenshots/dashboard.png) |
+
+| Sakhi AI Chat | ASHA Command Center |
+| --- | --- |
+| ![Sakhi AI Chat](docs/screenshots/sakhi.png) | ![ASHA Portal](docs/screenshots/asha.png) |
+
+| Scheme Navigator | Admin Analytics |
+| --- | --- |
+| ![Schemes](docs/screenshots/schemes.png) | ![Admin Analytics](docs/screenshots/admin.png) |
+
 ## Tech Stack
 
 - [React](https://react.dev/) 18 with TypeScript

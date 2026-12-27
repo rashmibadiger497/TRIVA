@@ -14,7 +14,8 @@
 ## Visual design & UX direction
 
 - Stack conventions: JSX/TSX, Tailwind CSS, lucide-react icons; no additional UI/icon/theme packages unless requested (per `.bolt/prompt`).
-- No project-specific palette, typography, or layout patterns established yet.
+- README screenshots gallery: two-column layout showing the six main views, images expected in `docs/screenshots/` as `landing.png`, `dashboard.png`, `sakhi.png`, `asha.png`, `schemes.png`, `admin.png`.
+- No project-specific palette, typography, or app layout patterns established yet.
 
 ## Decisions, constraints & rationale
 
@@ -23,7 +24,8 @@
 - Existing `rashmibadiger497/TRIVA` may be empty; empty repos block direct Bolt sync — creating the repo via Bolt is the fallback.
 - Reference: https://support.bolt.new/integrations/git
 - README added at top level: modules, tech stack (React, TypeScript, Vite, Tailwind, Supabase), setup/commands, project structure; syncs with repo.
-- README now includes a "Contributors & Maintainers" section (placed above License) crediting **Rashmi Badiger** as creator and sole maintainer, linked to her GitHub profile. User confirmed she is the solo contributor.
+- README includes a "Contributors & Maintainers" section (above License) crediting **Rashmi Badiger** as creator and sole maintainer, linked to her GitHub profile.
+- "Screenshots" section added to README after the features table; Bolt cannot capture screenshots (no browser tool), so user must add the image files themselves — gallery displays automatically once files exist.
 
 ## Open questions & assumptions
 
@@ -32,3 +34,4 @@
 - Repo visibility and branch strategy unknown.
 - Whether deployment follows the GitHub sync.
 - License choice for the README (currently written as MIT) unconfirmed.
+- Screenshot images not yet provided — README gallery will show broken placeholders until user adds them; layout/columns preference unconfirmed.
