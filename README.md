@@ -79,6 +79,10 @@ The app will be available at `http://localhost:5173`.
 └── ...
 ```
 
+## Contributors & Maintainers
+
+- **[Rashmi Badiger](https://github.com/rashmibadiger497)** — Creator and sole maintainer. Designed and built TRIVA end to end.
+
 ## License
 
 This project is licensed under the MIT License.
